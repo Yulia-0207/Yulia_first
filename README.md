@@ -81,7 +81,7 @@ python train_jinyong.py \     --device 0 \     --epochs 5 \     --batch_size 4 \
 
 - 每个 epoch 结束后模型会保存在 `model/epoch_X`。
 
-- 最终训练好的模型在最后一个 epoch 的文件夹中。
+- 最终训练好的模型在最后一个 epoch 的文件夹中。（由于模型文件pytorch_model.bin太大，所以没有上传）
 
 训练完成后打印模型参数量和结构：
 
