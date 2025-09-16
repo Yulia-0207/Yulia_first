@@ -1,0 +1,18 @@
+# 基础依赖
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+transformers>=4.40.0
+tqdm>=4.65.0
+
+# 可选工具库
+numpy>=1.25.0
+sentencepiece>=0.1.99
+tokenizers>=0.14.0
+
+# 用于更好地使用 GPU 和多线程
+psutil>=5.9.5
+
+# 数据处理相关（标准库足够，一般不用安装）
+# json, argparse, os
